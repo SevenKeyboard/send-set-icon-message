@@ -1,4 +1,4 @@
-﻿#Include AutoHotkey v1.1.0+
+﻿#Requires AutoHotkey v1.1.0+
 ;==============================================================
 ; sendSetIconMessage — Sets a window icon via WM_SETICON (optionally with SendMessageTimeout)
 ;
